@@ -38,14 +38,14 @@ const MaehyeonPE = () => {
             Maehyeon <br /><span className="text-indigo-600 text-outline">Sports Center</span>
           </h2>
           <p className="text-lg md:text-xl text-slate-500 font-medium max-w-2xl mx-auto mb-10">
-            매현중학교는 학생 주도성을 강화하고 지역사회와 연계한 <br className="hidden md:block" /> 미래형 학교 체육 모델을 만들어간다.
+            매현중학교는 학교스포츠클럽 활성화를 통해 학생 주도성을 강화하고 지역사회와 연계한 <br className="hidden md:block" /> 미래형 학교 체육 모델을 만들어간다.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <button className="bg-indigo-600 text-white px-8 py-4 rounded-2xl font-black text-lg hover:bg-indigo-700 transition shadow-xl shadow-indigo-200">
-              오늘의 경기 결과 확인
+              매현 학교스포츠클럽 활동
             </button>
             <button className="bg-white text-slate-900 border-2 border-slate-200 px-8 py-4 rounded-2xl font-black text-lg hover:bg-slate-50 transition">
-              연구학교 과제 안내
+              오아시스 활동
             </button>
           </div>
         </div>
@@ -98,7 +98,7 @@ const MaehyeonPE = () => {
               <h3 className="text-xl font-black mb-4">공지사항</h3>
               <ul className="space-y-4 text-sm opacity-90">
                 <li className="flex justify-between border-b border-white/10 pb-2">
-                  <span>체육 수행평가 일정</span>
+                  <span>체육 수행평가 안내</span>
                   <span className="font-mono">03.30</span>
                 </li>
                 <li className="flex justify-between border-b border-white/10 pb-2">
@@ -114,7 +114,7 @@ const MaehyeonPE = () => {
             
             <div className="bg-white rounded-[2rem] p-8 shadow-sm border border-slate-100">
               <h3 className="text-xl font-black mb-4 italic">지역연계 플랫폼</h3>
-              <p className="text-sm text-slate-500 mb-6 font-medium">우리 마을 체육 시설을 확인하고 함께 운동한다.</p>
+              <p className="text-sm text-slate-500 mb-6 font-medium">우리 마을 체육 시설을 확인하고 함께 운동을 합시다.</p>
               <button className="w-full bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-slate-800 transition">지도 바로가기</button>
             </div>
           </div>
